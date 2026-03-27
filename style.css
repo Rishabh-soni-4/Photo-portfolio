@@ -1,0 +1,49 @@
+:root {
+    --primary: #007bff;
+    --dark: #121212;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar { border-bottom: 1px solid rgba(255,255,255,0.1); }
+.navbar-brand span { color: var(--primary); }
+
+/* Hero Section */
+.hero-section { height: 80vh; padding-top: 80px; }
+
+/* Thumbnail Hover Focus Effect */
+.work-card {
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.work-card:hover {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+/* Jab ek par hover ho baaki dim ho jayein */
+#thumbnails:has(.work-card:hover) .work-card:not(:hover) {
+    opacity: 0.4;
+    filter: blur(2px);
+}
+
+/* Form Styling */
+.form-control {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    color: #fff;
+}
+
+.form-control:focus {
+    background: #222;
+    color: #fff;
+    border-color: var(--primary);
+    box-shadow: none;
+}
